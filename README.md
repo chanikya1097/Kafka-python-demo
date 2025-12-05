@@ -1,7 +1,3 @@
-Here is a professional README.md file for your project. You can copy-paste this directly into a file named README.md in your project folder.
-
-It covers everything we built, including the architecture, setup steps, and the critical fixes for Windows/Python 3.13.
-
 Local ETL Pipeline: MySQL to Kafka to File System
 A real-time data ingestion pipeline that extracts records from a local MySQL database, streams them through Apache Kafka, and loads them into local JSON files with content-based filtering.
 
