@@ -7,7 +7,7 @@ from kafka import KafkaProducer
 DB_CONFIG = {
     "host": "localhost",
     "user": "root",          # Your MySQL Username
-    "password": "Chanikya15241*",  # Your MySQL Password
+    "password": "yourpassword",  # Your MySQL Password
     "database": "lirr_db"  # <--- PUT YOUR DATABASE NAME HERE
 }
 TABLE_NAME = "raw_lirr_updates"  # <--- PUT YOUR TABLE NAME HERE
